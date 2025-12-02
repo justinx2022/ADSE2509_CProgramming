@@ -8,7 +8,7 @@ int main(){
     int n, sum = 0, max, min;
     float avg;
 
-    ptr = arr; // ✅ make ptr point to the array
+    ptr = arr; //  make ptr point to the array
 
     printf("Enter 5 numbers:\n");
     for(n = 0; n < 5; n++){
